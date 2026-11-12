@@ -175,7 +175,7 @@
 - [Local Descriptor Table](Local-Descriptor-Table)
 - [Logical Block Addressing](Logical-Block-Addressing)
 - [Long Mode](Long-Mode)
-- [Lowlevel offline](Lowlevel-offline)
+- [Lowlevel offline](https://lowlevel-eu.github.io/wiki/pages/2362/index.html)
 - [Machine-Specific Register](Machine-Specific-Register)
 - [Makefile](Makefile)
 - [Maschinensprache](Maschinensprache)
